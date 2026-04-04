@@ -1,0 +1,61 @@
+@media screen and (max-width: 853px) {
+
+    .hero-section {
+        flex-direction: column; 
+        align-items: center;
+        gap: 2rem;
+       
+
+    }
+    
+
+    .hero-texte {
+        text-align:left; 
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        font-size: 1.2rem;
+        margin-right: 1rem;
+    
+    }
+    .hero-texte p {
+        font-size: 1.5rem;
+        text-align: left;
+    }
+    .im-hero {
+        width: 90%;     
+        height: auto;    
+        margin-left: 0;  
+        aspect-ratio: 16 / 9;
+    }
+
+    .actualite {
+        width: 100%;   
+        padding: 0 1.5rem; 
+        /* margin-right: 170px; */
+    
+    }
+    .actu {
+        display: flex;
+        flex-direction: row; 
+        align-items: center;
+        gap: 1rem;
+        padding-bottom: 1.5rem; 
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .bloc-actu .actu:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    .actu img {
+        width: 100px;
+        min-width: 100px;
+        height: 70px;
+    }
+
+    .btn {
+        display: none;
+    }
+}
