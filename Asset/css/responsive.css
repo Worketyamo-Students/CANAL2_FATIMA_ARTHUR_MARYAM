@@ -59,3 +59,59 @@
         display: none;
     }
 }
+/* section actualite */
+@media screen and (max-width: 853px) {
+    .box-actu {
+        padding: 0 20px;
+        text-align: center;
+    }
+    .box-actu h1 {
+        margin-left: 0; 
+    }
+}
+/* section programme */
+@media screen and (max-width: 853px) {
+    .autres-programmes {
+        padding: 1rem 20px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory; 
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .autres-programmes::-webkit-scrollbar {
+        display: none;
+    }
+
+    .news-card {
+        min-width: 40%;
+        scroll-snap-align: start; 
+        
+    }
+}
+/* section affiche manequin */
+@media screen and (max-width: 853px) {
+    .autre-pub {
+        padding: 1rem 20px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory; 
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .autre-pub::-webkit-scrollbar {
+        display: none;
+    }
+
+    .news-card {
+        min-width: 40%;
+        scroll-snap-align: start; 
+        
+    }
+}
+/* footer */
+@media screen and (max-width: 853px){
+    .logo{
+        width: 160px;
+        height: 140.7961883544922px;
+        margin-top: 40px;
+    }
+}
